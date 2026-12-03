@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void cube_value() {
-    int x = 7;
-    int cube = x * x * x;
-    (void)cube;
-}
-
 void midpoint_value() {
     int a = 14, b = 30;
     int mid = (a + b) / 2;
@@ -32,15 +26,18 @@ void char_frequency() {
 }
 
 extern "C" int gentle_cove();
-extern "C" void prime_thicket();
-extern "C" void lunar_grove();
+extern "C" void silver_quartz();
+extern "C" void misty_signal();
+extern "C" void brisk_bridge();
+extern "C" void misty_kite();
 
 int main() {
-    cube_value();
     midpoint_value();
     count_spaces();
     char_frequency();
-    prime_thicket();
-    lunar_grove();
+    silver_quartz();
+    misty_signal();
+    brisk_bridge();
+    misty_kite();
     return gentle_cove();
 }
