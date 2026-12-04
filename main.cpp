@@ -25,19 +25,31 @@ void char_frequency() {
     (void)count;
 }
 
+void cube_value() {
+    int x = 7;
+    int cube = x * x * x;
+    (void)cube;
+}
+
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
 extern "C" int gentle_cove();
-extern "C" void silver_quartz();
-extern "C" void misty_signal();
-extern "C" void brisk_bridge();
-extern "C" void misty_kite();
+extern "C" void sable_delta();
+extern "C" void amber_ripple();
+extern "C" void placid_prism();
 
 int main() {
     midpoint_value();
     count_spaces();
     char_frequency();
-    silver_quartz();
-    misty_signal();
-    brisk_bridge();
-    misty_kite();
+    cube_value();
+    shift_right();
+    sable_delta();
+    amber_ripple();
+    placid_prism();
     return gentle_cove();
 }
